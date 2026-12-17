@@ -1,0 +1,22 @@
+Check,Status,Observed,Expected,Details
+Feature CSV exists after save,PASS,True,True,Features/steel_defect_features.csv
+"Feature rows equal 12,568 preprocessed images",PASS,12568,12568,"rows=12,568, inventory=12,568"
+Schema is ImageId + exactly 15 features,PASS,16,16,columns=16: ImageId + 15 features
+Feature columns are unique,PASS,15,15,15 unique feature names
+Duplicate ImageIds,PASS,0,0,duplicates=0
+Missing feature values,PASS,0,0,missing=0
+Infinite feature values,PASS,0,0,infinite=0
+All feature values finite,PASS,0,0,non-finite=0
+All feature columns numeric,PASS,0,0,non-numeric columns=0
+"All 6,666 annotated defective IDs covered",PASS,6666,6666,"covered=6,666/6,666"
+"All 5,902 defect-free images covered",PASS,5902,5902,"covered=5,902/5,902"
+Feature IDs exactly match preprocessed inventory,PASS,0,0,"missing=0, extra=0"
+No prohibited annotation columns in feature table,PASS,0,0,found=[]
+Working sample validation passed,PASS,8,8,8/8 sample checks passed
+Failed image extractions,PASS,0,0,failures=0
+SSIM reference readable and validated,PASS,fb4ad0679.png,fb4ad0679.png,"shape=(256, 1600), dtype=uint8"
+SSIM reference is defect-free (absent from cleaned CSV),PASS,True,True,fb4ad0679.jpg not in cleaned annotation IDs
+SSIM reference self-comparison is ~1.0,PASS,1.0,~1.0,SSIM_to_Reference(fb4ad0679.jpg)=1.000000
+Custom OpenCV SSIM agrees with scikit-image on sample,PASS,0.001556,< 0.005,max |difference|=0.001556 (< 0.005 tolerance)
+Morphological fallback only when no candidate component exists,PASS,3,documented fallback,images_with_no_candidate_component=3; 0.0 shape/skeleton fallback applied and rows retained
+Read-only inputs unchanged (SHA-256 before vs after),PASS,True,True,Dataset/train.csv: unchanged; Cleaned/train_cleaned.csv: unchanged; Notebooks/03_image_preprocessing.ipynb: unchanged

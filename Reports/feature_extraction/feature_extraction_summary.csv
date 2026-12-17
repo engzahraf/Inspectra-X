@@ -1,0 +1,39 @@
+Metric,Value
+Notebook,04_feature_extraction.ipynb
+Input image directory,D:\Projects\Ongoing\Inspectra X\ML\Processed\preprocessed_images
+Preprocessed images processed,12568
+Feature table rows,12568
+Feature columns (excluding ImageId),15
+Feature table total columns,16
+Texture features,5
+Edge features,3
+Morphological features,4
+Statistical/spectral features,3
+Annotated defective unique ImageIds,6666
+Defect-free images (not in cleaned CSV),5902
+Failed image extractions,0
+Missing feature values,0
+Infinite feature values,0
+Duplicate ImageIds,0
+Extraction workers (threads),8
+Full extraction wall-clock seconds,521.8
+Full extraction wall-clock minutes,8.7
+Effective ms per image,41.52
+Sample extraction seconds,2.19
+SSIM reference ImageId,fb4ad0679.jpg
+SSIM reference processed file,fb4ad0679.png
+SSIM reference selection rule,"Label-free: zero exact-zero padding, HighIntensityFraction < 0.001, closest mean intensity to dataset median (tie-break ImageId)"
+SSIM reference dataset median mean intensity,93.2221
+SSIM reference mean intensity,93.2251
+SSIM reference confirmed defect-free,True
+SSIM reference self-SSIM,1.0
+SSIM method,"Gaussian-window SSIM, sigma=1.5, data_range=255, C1=(0.01*255)^2, C2=(0.03*255)^2"
+SSIM custom vs scikit-image max abs difference (sample),0.001556
+Morphology segmentation,"Label-free image residual to Gaussian background (sigma=15), smoothing sigma=2, valid-surface hysteresis 95th/99th percentile, 8-connected, morphological closing 3x3 ellipse, min area 100 px, near-black border padding excluded"
+Morphology images with no candidate component (0.0 fallbacks),3
+Feature flag counts,no_candidate_component=3
+Validation checks passed,21/21
+Feature CSV,D:\Projects\Ongoing\Inspectra X\ML\Features\steel_defect_features.csv
+Feature statistics report,D:\Projects\Ongoing\Inspectra X\ML\Reports\feature_extraction\feature_statistics.csv
+Feature validation report,D:\Projects\Ongoing\Inspectra X\ML\Reports\feature_extraction\feature_validation_report.csv
+Feature summary report,D:\Projects\Ongoing\Inspectra X\ML\Reports\feature_extraction\feature_extraction_summary.csv

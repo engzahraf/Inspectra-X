@@ -1,0 +1,4 @@
+Column,TotalRows,NullCount,NullPercentage,BlankStringCount,BlankStringPercentage,TotalMissingOrBlank,TotalMissingOrBlankPct,DefectFreeNaNCount,GenuinelyInvalidCount,DefectFreeDiskOnlyImages,ActionTaken,Interpretation
+ImageId,7095,0,0.0,0,0.0,0,0.0,0,0,5902,Retained all valid ImageIds,Primary image filename identifier; missing values are genuinely invalid.
+ClassId,7095,0,0.0,0,0.0,0,0.0,0,0,0,Retained all valid ClassIds (1-4),Steel defect class (1-4); missing or out-of-range values are genuinely invalid.
+EncodedPixels,7095,0,0.0,0,0.0,0,0.0,0,0,5902,Preserved defect-free representations (no NaN EncodedPixels removed),"RLE defect mask. In compact Severstal CSV, defect-free images (5,902 files) have no CSV row; any NaN EncodedPixels with valid ImageId/ClassId represents defect-free class and is preserved."

@@ -1,0 +1,3 @@
+CheckName,DuplicateCount,RecordsRemoved,RecordsRemaining,MultiClassImagesPreserved,Status
+ExactDuplicateRows,0,0,7095,427,Passed - 0 exact duplicates
+DuplicateImageIdClassIdPairs,0,0,7095,427,"Passed - 0 duplicate (ImageId, ClassId) pairs"

@@ -1,0 +1,45 @@
+Category,Metric,Value,Notes
+Dataset,Project root,D:\Projects\Ongoing\Inspectra X\ML,Resolved relative to Notebooks/ folder
+Dataset,Original images directory,D:\Projects\Ongoing\Inspectra X\ML\Dataset\train_images,Read-only source
+Dataset,Cleaned annotation CSV,D:\Projects\Ongoing\Inspectra X\ML\Cleaned\train_cleaned.csv,Read-only annotation metadata
+Dataset,Total original image files,12568,All files in Dataset/train_images/
+Dataset,Annotated (defective) images,6666,Unique ImageIds in train_cleaned.csv
+Dataset,Defect-free images (on disk only),5902,Not present in annotation CSV; valid defect-free images
+Original validation,Readable original images,12568,Decoded by OpenCV
+Original validation,Original images with expected properties,12568,"Expected: 1600 x 256, 3 channels, uint8"
+Original validation,Images with identical RGB channels,12568,ChannelMaxDiff == 0; grayscale conversion is lossless
+Original properties,Median per-image mean intensity,93.22,Gray levels 0-255
+Original properties,Median P1-P99 dynamic range,147.0,Gray levels
+Original properties,Images with P1 <= 2,3890,Dark lower tail (often background)
+Original properties,Median exact-zero pixel fraction (%),0.0,Background outside steel strip
+Noise analysis,Median estimated noise sigma,2.869,Gray levels out of 255 (Immerkaer estimator)
+Filtering investigation,Gaussian 3x3 gradient retention (%),60.78,Noise reduction 87.95% on sample
+Filtering investigation,Median 3x3 gradient retention (%),57.53,Noise reduction 67.94% on sample
+Filtering decision,Gaussian or median filter applied,No,Low noise; filtering attenuates fine defect edges/texture
+Normalization investigation,Percentile P1-P99 noise amplification (x),1.651,Sample mean after/before noise sigma
+Normalization investigation,Min-Max noise amplification (x),1.096,Sample mean after/before noise sigma
+Normalization decision,Per-image intensity normalization applied,No,Global uint8 scale already consistent; stretching amplifies noise and alters contrast
+Final pipeline,Grayscale conversion,cv2.COLOR_BGR2GRAY,ITU-R BT.601 luminance weights; lossless for identical RGB channels
+Final pipeline,Gaussian filtering,Not applied,Evidence-based decision from sample investigation
+Final pipeline,Median filtering,Not applied,Evidence-based decision from sample investigation
+Final pipeline,Intensity normalization,Not applied,Evidence-based decision from sample investigation
+Final pipeline,Resizing / cropping,Not applied,Preserve original 1600 x 256 dimensions and annotation alignment
+Final pipeline,Output format,"PNG (lossless, 8-bit grayscale)",Separate from originals; no JPEG recompression artifacts
+Processing,Images attempted,12568,All original images
+Processing,Images successfully processed,12568,Passed all validations
+Processing,Validation failures,0,Readability/dimension/dtype/channel/pixel-equality check
+Processing,Processing time (seconds),277.4,4.62 minutes
+Processed validation,Processed images readable from disk,12568,OpenCV reload check
+Processed validation,Processed images 1600 x 256,12568,Dimensions preserved
+Processed validation,Processed images uint8,12568,Data type preserved
+Processed validation,Processed images single-channel grayscale,12568,ndim == 2
+Processed validation,Pixel-exact matches with source grayscale,12568,np.array_equal on reloaded PNG
+Outputs,Processed PNG files on disk,12568,D:\Projects\Ongoing\Inspectra X\ML\Processed\preprocessed_images
+Outputs,Total processed size (MB),2963.24,PNG lossless files
+Outputs,Total original images size (MB),1194.1,Source JPG files
+Integrity,Dataset/train.csv unchanged (SHA-256),True,653e98583cdcacc71c74924e40baa6edd24b3710581742c1ddfddc0037c41c4e
+Integrity,Cleaned/train_cleaned.csv unchanged (SHA-256),True,0133a7bef5dcc24f4741636f1e158b12d8a2d5ebb7f21f4792552f190f370e71
+Integrity,Original image file count unchanged,True,"12,568 files"
+Scope,Patch generation performed,No,Out of scope for this notebook
+Scope,Feature extraction performed,No,Out of scope for this notebook
+Scope,ML model training performed,No,Out of scope for this notebook

@@ -1,0 +1,20 @@
+Metric,Value,Notes
+Original CSV Path,D:\Projects\Ongoing\Inspectra X\ML\Dataset\train.csv,Kept completely unmodified
+Original CSV SHA-256,653e98583cdcacc71c74924e40baa6edd24b3710581742c1ddfddc0037c41c4e,Integrity hash before cleaning
+Original CSV Rows,7095,Total annotation records loaded
+Original CSV Columns,3,"ImageId, ClassId, EncodedPixels"
+Unique ImageIds in CSV (Raw),6666,Images with at least one defect row
+Total Images on Disk (train_images/),12568,Actual image files found on disk
+Defect-Free Disk Images (Not in CSV),5902,Valid defect-free steel surface images
+NaN EncodedPixels in CSV (Preserved),0,Defect-free NaN markers preserved
+Genuinely Invalid Missing Records Removed,0,"Missing/invalid ImageId, ClassId, or blank string"
+Exact Duplicate Rows Removed,0,Confirmed duplicate rows
+"Duplicate (ImageId, ClassId) Removed",0,Multi-class images preserved
+Multi-Class Defective Images Preserved,427,Images with 2 or more defect classes
+Missing Image Files (CSV vs Disk),0,ImageIds in CSV absent from train_images/
+Corrupted / Unreadable Images,0,Checked via OpenCV and PIL
+Images with Unexpected Dimensions/Channels,0,"Expected (256, 1600, 3)"
+Valid RLE Annotations,7095,"Passed format, parity, range, and overlap checks"
+Invalid RLE Annotations,0,Logged in invalid_annotations_report.csv
+Cleaned CSV Rows Saved,7095,Saved to D:\Projects\Ongoing\Inspectra X\ML\Cleaned\train_cleaned.csv
+Unique ImageIds in Cleaned CSV,6666,Ready for Stage 3: Image Preprocessing
