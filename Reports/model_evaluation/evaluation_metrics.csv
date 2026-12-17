@@ -1,0 +1,6 @@
+Model_Key,Algorithm,Eval_Split,Num_Samples,Subset_Accuracy,Hamming_Loss,Macro_Precision,Macro_Recall,Macro_F1,Micro_Precision,Micro_Recall,Micro_F1,Weighted_F1,Macro_ROC_AUC,Micro_ROC_AUC,Weighted_ROC_AUC
+random_forest_model,Random Forest Classifier,Validation,1885,0.774,0.0678,0.6779,0.5463,0.5978,0.7987,0.6943,0.7428,0.7377,0.933,0.9608,0.9314
+xgboost_model,XGBoost Classifier,Validation,1885,0.7777,0.0675,0.784,0.5214,0.6173,0.8184,0.6698,0.7367,0.7259,0.9402,0.9609,0.9272
+knn_model,K-Nearest Neighbors (KNN),Validation,1885,0.7369,0.0816,0.6354,0.4561,0.5243,0.7494,0.6331,0.6864,0.6749,0.8514,0.9125,0.8646
+logistic_regression_model,Logistic Regression,Validation,1885,0.3135,0.2525,0.272,0.8355,0.3582,0.3312,0.7761,0.4643,0.5817,0.8475,0.8288,0.8153
+svm_model,Support Vector Machine (SVM),Validation,1885,0.5411,0.1424,0.3806,0.8569,0.4856,0.4969,0.8401,0.6245,0.6994,0.9267,0.9509,0.9109

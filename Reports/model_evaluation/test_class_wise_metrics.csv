@@ -1,0 +1,21 @@
+Model_Key,Algorithm,Class,Support_Pos,Support_Neg,Prevalence_Pct,TP,FP,FN,TN,Precision,Recall,F1_Score,Specificity,ROC_AUC,ROC_AUC_Status
+random_forest_model,Random Forest Classifier,Class_1,135,1751,7.16,76,22,59,1729,0.7755,0.563,0.6524,0.9874,0.9598,Defined
+random_forest_model,Random Forest Classifier,Class_2,37,1849,1.96,22,28,15,1821,0.44,0.5946,0.5057,0.9849,0.9801,Defined
+random_forest_model,Random Forest Classifier,Class_3,773,1113,40.99,591,112,182,1001,0.8407,0.7646,0.8008,0.8994,0.9284,Defined
+random_forest_model,Random Forest Classifier,Class_4,120,1766,6.36,39,22,81,1744,0.6393,0.325,0.4309,0.9875,0.9149,Defined
+xgboost_model,XGBoost Classifier,Class_1,135,1751,7.16,72,12,63,1739,0.8571,0.5333,0.6575,0.9931,0.9613,Defined
+xgboost_model,XGBoost Classifier,Class_2,37,1849,1.96,17,5,20,1844,0.7727,0.4595,0.5763,0.9973,0.9833,Defined
+xgboost_model,XGBoost Classifier,Class_3,773,1113,40.99,570,108,203,1005,0.8407,0.7374,0.7857,0.903,0.911,Defined
+xgboost_model,XGBoost Classifier,Class_4,120,1766,6.36,27,12,93,1754,0.6923,0.225,0.3396,0.9932,0.9105,Defined
+knn_model,K-Nearest Neighbors (KNN),Class_1,135,1751,7.16,69,37,66,1714,0.6509,0.5111,0.5726,0.9789,0.8545,Defined
+knn_model,K-Nearest Neighbors (KNN),Class_2,37,1849,1.96,11,12,26,1837,0.4783,0.2973,0.3667,0.9935,0.9013,Defined
+knn_model,K-Nearest Neighbors (KNN),Class_3,773,1113,40.99,565,163,208,950,0.7761,0.7309,0.7528,0.8535,0.879,Defined
+knn_model,K-Nearest Neighbors (KNN),Class_4,120,1766,6.36,28,22,92,1744,0.56,0.2333,0.3294,0.9875,0.7715,Defined
+logistic_regression_model,Logistic Regression,Class_1,135,1751,7.16,116,626,19,1125,0.1563,0.8593,0.2645,0.6425,0.8175,Defined
+logistic_regression_model,Logistic Regression,Class_2,37,1849,1.96,37,337,0,1512,0.0989,1.0,0.18,0.8177,0.9536,Defined
+logistic_regression_model,Logistic Regression,Class_3,773,1113,40.99,573,306,200,807,0.6519,0.7413,0.6937,0.7251,0.8011,Defined
+logistic_regression_model,Logistic Regression,Class_4,120,1766,6.36,89,404,31,1362,0.1805,0.7417,0.2904,0.7712,0.795,Defined
+svm_model,Support Vector Machine (SVM),Class_1,135,1751,7.16,123,300,12,1451,0.2908,0.9111,0.4409,0.8287,0.9384,Defined
+svm_model,Support Vector Machine (SVM),Class_2,37,1849,1.96,36,141,1,1708,0.2034,0.973,0.3364,0.9237,0.9782,Defined
+svm_model,Support Vector Machine (SVM),Class_3,773,1113,40.99,602,172,171,941,0.7778,0.7788,0.7783,0.8455,0.8929,Defined
+svm_model,Support Vector Machine (SVM),Class_4,120,1766,6.36,94,283,26,1483,0.2493,0.7833,0.3783,0.8398,0.8868,Defined

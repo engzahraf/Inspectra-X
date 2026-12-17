@@ -1,0 +1,21 @@
+Model_Key,Algorithm,Class,TP,FP,FN,TN,Precision,Recall,F1_Score
+random_forest_model,Random Forest Classifier,Class_1,71,9,63,1742,0.8875,0.5299,0.6636
+random_forest_model,Random Forest Classifier,Class_2,19,20,18,1828,0.4872,0.5135,0.5
+random_forest_model,Random Forest Classifier,Class_3,605,113,167,1000,0.8426,0.7837,0.8121
+random_forest_model,Random Forest Classifier,Class_4,43,44,77,1721,0.4943,0.3583,0.4155
+xgboost_model,XGBoost Classifier,Class_1,66,6,68,1745,0.9167,0.4925,0.6408
+xgboost_model,XGBoost Classifier,Class_2,19,6,18,1842,0.76,0.5135,0.6129
+xgboost_model,XGBoost Classifier,Class_3,589,124,183,989,0.8261,0.763,0.7933
+xgboost_model,XGBoost Classifier,Class_4,38,22,82,1743,0.6333,0.3167,0.4222
+knn_model,K-Nearest Neighbors (KNN),Class_1,69,30,65,1721,0.697,0.5149,0.5923
+knn_model,K-Nearest Neighbors (KNN),Class_2,12,10,25,1838,0.5455,0.3243,0.4068
+knn_model,K-Nearest Neighbors (KNN),Class_3,561,156,211,957,0.7824,0.7267,0.7535
+knn_model,K-Nearest Neighbors (KNN),Class_4,31,29,89,1736,0.5167,0.2583,0.3444
+logistic_regression_model,Logistic Regression,Class_1,121,550,13,1201,0.1803,0.903,0.3006
+logistic_regression_model,Logistic Regression,Class_2,35,329,2,1519,0.0962,0.9459,0.1746
+logistic_regression_model,Logistic Regression,Class_3,580,304,192,809,0.6561,0.7513,0.7005
+logistic_regression_model,Logistic Regression,Class_4,89,483,31,1282,0.1556,0.7417,0.2572
+svm_model,Support Vector Machine (SVM),Class_1,116,287,18,1464,0.2878,0.8657,0.432
+svm_model,Support Vector Machine (SVM),Class_2,32,135,5,1713,0.1916,0.8649,0.3137
+svm_model,Support Vector Machine (SVM),Class_3,641,163,131,950,0.7973,0.8303,0.8135
+svm_model,Support Vector Machine (SVM),Class_4,104,319,16,1446,0.2459,0.8667,0.3831
