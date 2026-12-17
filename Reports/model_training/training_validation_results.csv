@@ -1,0 +1,6 @@
+Model_Key,Algorithm,Train_Macro_F1,Train_Micro_F1,Val_Macro_F1,Val_Micro_F1,Val_Weighted_F1,Val_Exact_Match,Val_Hamming_Loss,Val_F1_Class_1,Val_F1_Class_2,Val_F1_Class_3,Val_F1_Class_4,Status,Warnings
+random_forest_model,Random Forest Classifier,0.9574,0.9811,0.5978,0.7428,0.7377,0.774,0.0678,0.6636,0.5,0.8121,0.4155,Success,None
+xgboost_model,XGBoost Classifier,0.8603,0.8595,0.6173,0.7367,0.7259,0.7777,0.0675,0.6408,0.6129,0.7933,0.4222,Success,None
+knn_model,K-Nearest Neighbors (KNN),1.0,1.0,0.5243,0.6864,0.6749,0.7369,0.0816,0.5923,0.4068,0.7535,0.3444,Success,None
+logistic_regression_model,Logistic Regression,0.3553,0.4602,0.3582,0.4643,0.5817,0.3135,0.2525,0.3006,0.1746,0.7005,0.2572,Success,None
+svm_model,Support Vector Machine (SVM),0.5039,0.6287,0.4856,0.6245,0.6994,0.5411,0.1424,0.432,0.3137,0.8135,0.3831,Success,None

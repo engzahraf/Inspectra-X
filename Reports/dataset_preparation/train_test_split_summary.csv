@@ -1,0 +1,5 @@
+Split,Rows,Columns,Percentage,Split_Method,Random_State
+Full,12568,20,100.0,Original,42
+Train,8797,20,70.0,MultilabelStratifiedShuffleSplit,42
+Validation,1885,20,15.0,MultilabelStratifiedShuffleSplit,42
+Test,1886,20,15.01,MultilabelStratifiedShuffleSplit,42

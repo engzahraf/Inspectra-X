@@ -1,0 +1,12 @@
+Metric,Value
+Total_Images,12568
+Total_Columns,20
+Feature_Columns,15
+Target_Columns,4
+Defective_Images,6666
+Defect_Free_Images,5902
+Single_Label_Images,6239
+Multi_Label_Images,427
+Train_Images,8797
+Validation_Images,1885
+Test_Images,1886

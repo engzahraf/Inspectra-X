@@ -1,0 +1,10 @@
+Metric,Value
+Training_Images_Used,8797
+Test_Data_Used,False
+Total_Original_Features,15
+Target_Classes_Evaluated,4
+Selected_Features_Count,12
+Excluded_Features_Count,3
+Top_Combined_Feature,LBP_Histogram_Entropy
+Selected_Features_List,"LBP_Histogram_Entropy, Image_Entropy, GLCM_Energy, GLCM_Correlation, SSIM_to_Reference, Gabor_Response_Energy, Canny_Edge_Density, Connected_Component_Count, Defect_Aspect_Ratio, Sobel_Edge_Magnitude_Mean, Skeleton_Branching_Complexity, Fourier_Peak_Frequency"
+Excluded_Features_List,"GLCM_Contrast, Laplacian_Edge_Variance, Largest_Component_Solidity"

@@ -1,0 +1,8 @@
+Label,Positive_Count,Negative_Count,Positive_Pct,Negative_Pct
+Class_1,628,8169,7.14,92.86
+Class_2,173,8624,1.97,98.03
+Class_3,3605,5192,40.98,59.02
+Class_4,561,8236,6.38,93.62
+Defect_Free (0 classes),4124,4673,46.88,53.12
+Single_Label (1 class),4381,4416,49.8,50.2
+Multi_Label (>=2 classes),292,8505,3.32,96.68

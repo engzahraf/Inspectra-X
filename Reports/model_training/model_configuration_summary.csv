@@ -1,0 +1,6 @@
+Model_Key,Algorithm,Uses_StandardScaler,Configuration
+random_forest_model,Random Forest Classifier,False,"OneVsRest(RandomForestClassifier(n_estimators=200, max_depth=18, min_samples_leaf=2, class_weight='balanced', random_state=42))"
+xgboost_model,XGBoost Classifier,False,"OneVsRest(XGBClassifier(n_estimators=250, max_depth=5, learning_rate=0.05, subsample=0.8, colsample_bytree=0.8, random_state=42))"
+knn_model,K-Nearest Neighbors (KNN),True,"OneVsRest(Pipeline(StandardScaler -> KNeighborsClassifier(n_neighbors=5, weights='distance')))"
+logistic_regression_model,Logistic Regression,True,"OneVsRest(Pipeline(StandardScaler -> LogisticRegression(C=1.0, class_weight='balanced', max_iter=1000, random_state=42)))"
+svm_model,Support Vector Machine (SVM),True,"OneVsRest(Pipeline(StandardScaler -> SVC(C=1.0, kernel='rbf', class_weight='balanced', probability=True, random_state=42)))"

@@ -1,0 +1,14 @@
+Check,Observed_Value,Passed,Details
+Total images,12568,True,Matches feature dataset row count
+Total columns,20,True,1 ImageId + 15 features + 4 targets
+Defect-free images,5902,True,"All defect-free images preserved with [0,0,0,0]"
+Single-label images,6239,True,Images with exactly 1 defect class
+Multi-label images (>=2 classes),427,True,Images with 2 or more defect classes
+Missing values,0,True,Zero NaN values across all columns
+Infinite numeric values,0,True,Zero +/-inf values across all features
+Duplicate ImageIds,0,True,All ImageIds are unique
+Invalid target labels,0,True,"All target values strictly in {0, 1}"
+All features numeric,True,True,All 15 feature columns have numeric dtypes
+Train + Val + Test row sum,12568,True,"Sum of all three splits equals 12,568"
+Overlap across splits,0,True,"Zero ImageId overlap between Train, Validation, and Test"
+Exact ImageId coverage,True,True,Every original ImageId appears in exactly one split

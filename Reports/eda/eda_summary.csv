@@ -1,0 +1,13 @@
+Metric,Value
+Training_Images,8797
+Numerical_Features,15
+Target_Columns,4
+Missing_Values,0
+Infinite_Values,0
+Duplicate_ImageIds,0
+Defect_Free_Images_Train,4124
+Single_Label_Images_Train,4381
+Multi_Label_Images_Train,292
+High_Corr_Pairs_AbsR_GE_0_70,10
+Strongest_Corr_Pair,GLCM_Contrast vs Gabor_Response_Energy (r=0.9833)
+Top_IQR_Outlier_Feature,"GLCM_Energy (1,281, 14.56%)"

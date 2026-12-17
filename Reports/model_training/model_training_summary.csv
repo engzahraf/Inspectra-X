@@ -1,0 +1,6 @@
+Model_Key,Algorithm,Status,Num_Features,Num_Targets,Uses_StandardScaler,Train_Time_Sec,Warnings
+random_forest_model,Random Forest Classifier,Success,15,4,False,2.774,None
+xgboost_model,XGBoost Classifier,Success,15,4,False,0.873,None
+knn_model,K-Nearest Neighbors (KNN),Success,15,4,True,0.086,None
+logistic_regression_model,Logistic Regression,Success,15,4,True,0.146,None
+svm_model,Support Vector Machine (SVM),Success,15,4,True,27.348,None
