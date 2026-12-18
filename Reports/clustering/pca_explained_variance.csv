@@ -1,0 +1,3 @@
+Component,Singular_Value,Explained_Variance,Explained_Variance_Ratio,Explained_Variance_Pct,Cumulative_Explained_Variance,Cumulative_Explained_Variance_Pct,Fitted_On
+PC1,224.34113146883658,5.72179891640721,0.38140989934991326,38.140989934991325,0.38140989934991326,38.140989934991325,"X_train (8,797 standardised training samples)"
+PC2,162.25746961723289,2.9931203327179685,0.1995186726276931,19.95186726276931,0.5809285719776064,58.09285719776064,"X_train (8,797 standardised training samples)"

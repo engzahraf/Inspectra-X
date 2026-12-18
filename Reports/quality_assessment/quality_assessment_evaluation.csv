@@ -1,0 +1,72 @@
+Section,Split,Metric,Value,Notes
+Classification_Overall,train,Subset_Accuracy,0.9783,multi-label Random Forest at threshold 0.5
+Classification_Overall,train,Hamming_Loss,0.0054,multi-label Random Forest at threshold 0.5
+Classification_Overall,train,Macro_Precision,0.9207,multi-label Random Forest at threshold 0.5
+Classification_Overall,train,Macro_Recall,0.9994,multi-label Random Forest at threshold 0.5
+Classification_Overall,train,Macro_F1,0.9574,multi-label Random Forest at threshold 0.5
+Classification_Overall,train,Micro_Precision,0.9646,multi-label Random Forest at threshold 0.5
+Classification_Overall,train,Micro_Recall,0.9982,multi-label Random Forest at threshold 0.5
+Classification_Overall,train,Micro_F1,0.9811,multi-label Random Forest at threshold 0.5
+Classification_Overall,train,Weighted_F1,0.9814,multi-label Random Forest at threshold 0.5
+Classification_Overall,train,Macro_ROC_AUC,0.9996,multi-label Random Forest at threshold 0.5
+Classification_Overall,train,Micro_ROC_AUC,0.9997,multi-label Random Forest at threshold 0.5
+Classification_Overall,train,Weighted_ROC_AUC,0.9996,multi-label Random Forest at threshold 0.5
+Classification_Class_2,train,Precision,0.8238,"minority class, positives=173"
+Classification_Class_2,train,Recall,1.0,"minority class, positives=173"
+Classification_Class_2,train,F1_Score,0.9034,"minority class, positives=173"
+Classification_Class_2,train,ROC_AUC,0.9996,"minority class, positives=173"
+Classification_Overall,validation,Subset_Accuracy,0.774,multi-label Random Forest at threshold 0.5
+Classification_Overall,validation,Hamming_Loss,0.0678,multi-label Random Forest at threshold 0.5
+Classification_Overall,validation,Macro_Precision,0.6779,multi-label Random Forest at threshold 0.5
+Classification_Overall,validation,Macro_Recall,0.5463,multi-label Random Forest at threshold 0.5
+Classification_Overall,validation,Macro_F1,0.5978,multi-label Random Forest at threshold 0.5
+Classification_Overall,validation,Micro_Precision,0.7987,multi-label Random Forest at threshold 0.5
+Classification_Overall,validation,Micro_Recall,0.6943,multi-label Random Forest at threshold 0.5
+Classification_Overall,validation,Micro_F1,0.7428,multi-label Random Forest at threshold 0.5
+Classification_Overall,validation,Weighted_F1,0.7377,multi-label Random Forest at threshold 0.5
+Classification_Overall,validation,Macro_ROC_AUC,0.933,multi-label Random Forest at threshold 0.5
+Classification_Overall,validation,Micro_ROC_AUC,0.9608,multi-label Random Forest at threshold 0.5
+Classification_Overall,validation,Weighted_ROC_AUC,0.9314,multi-label Random Forest at threshold 0.5
+Classification_Class_2,validation,Precision,0.4872,"minority class, positives=37"
+Classification_Class_2,validation,Recall,0.5135,"minority class, positives=37"
+Classification_Class_2,validation,F1_Score,0.5,"minority class, positives=37"
+Classification_Class_2,validation,ROC_AUC,0.9261,"minority class, positives=37"
+Classification_Overall,test,Subset_Accuracy,0.7667,multi-label Random Forest at threshold 0.5
+Classification_Overall,test,Hamming_Loss,0.0691,multi-label Random Forest at threshold 0.5
+Classification_Overall,test,Macro_Precision,0.6739,multi-label Random Forest at threshold 0.5
+Classification_Overall,test,Macro_Recall,0.5618,multi-label Random Forest at threshold 0.5
+Classification_Overall,test,Macro_F1,0.5975,multi-label Random Forest at threshold 0.5
+Classification_Overall,test,Micro_Precision,0.7982,multi-label Random Forest at threshold 0.5
+Classification_Overall,test,Micro_Recall,0.6836,multi-label Random Forest at threshold 0.5
+Classification_Overall,test,Micro_F1,0.7365,multi-label Random Forest at threshold 0.5
+Classification_Overall,test,Weighted_F1,0.7301,multi-label Random Forest at threshold 0.5
+Classification_Overall,test,Macro_ROC_AUC,0.9458,multi-label Random Forest at threshold 0.5
+Classification_Overall,test,Micro_ROC_AUC,0.9641,multi-label Random Forest at threshold 0.5
+Classification_Overall,test,Weighted_ROC_AUC,0.9327,multi-label Random Forest at threshold 0.5
+Classification_Class_2,test,Precision,0.44,"minority class, positives=37"
+Classification_Class_2,test,Recall,0.5946,"minority class, positives=37"
+Classification_Class_2,test,F1_Score,0.5057,"minority class, positives=37"
+Classification_Class_2,test,ROC_AUC,0.9801,"minority class, positives=37"
+Reference_Burden_Agreement,train,Exact_Tier_Match,0.9783,"reference tier from true defect-label count (0/1/2/3+), not official quality ground truth"
+Reference_Burden_Agreement,train,Within_One_Tier,1.0,"reference tier from true defect-label count (0/1/2/3+), not official quality ground truth"
+Reference_Burden_Agreement,train,Mean_Abs_Tier_Diff,0.0217,"reference tier from true defect-label count (0/1/2/3+), not official quality ground truth"
+Reference_Burden_Agreement,train,Quadratic_Weighted_Kappa,0.9667,"reference tier from true defect-label count (0/1/2/3+), not official quality ground truth"
+Reference_Burden_Agreement,train,Macro_F1_vs_Reference,0.8977,"reference tier from true defect-label count (0/1/2/3+), not official quality ground truth"
+Reference_Burden_Agreement,validation,Exact_Tier_Match,0.8069,"reference tier from true defect-label count (0/1/2/3+), not official quality ground truth"
+Reference_Burden_Agreement,validation,Within_One_Tier,0.9889,"reference tier from true defect-label count (0/1/2/3+), not official quality ground truth"
+Reference_Burden_Agreement,validation,Mean_Abs_Tier_Diff,0.2042,"reference tier from true defect-label count (0/1/2/3+), not official quality ground truth"
+Reference_Burden_Agreement,validation,Quadratic_Weighted_Kappa,0.6414,"reference tier from true defect-label count (0/1/2/3+), not official quality ground truth"
+Reference_Burden_Agreement,validation,Macro_F1_vs_Reference,0.6008,"reference tier from true defect-label count (0/1/2/3+), not official quality ground truth"
+Reference_Burden_Agreement,test,Exact_Tier_Match,0.7959,"reference tier from true defect-label count (0/1/2/3+), not official quality ground truth"
+Reference_Burden_Agreement,test,Within_One_Tier,0.9894,"reference tier from true defect-label count (0/1/2/3+), not official quality ground truth"
+Reference_Burden_Agreement,test,Mean_Abs_Tier_Diff,0.2147,"reference tier from true defect-label count (0/1/2/3+), not official quality ground truth"
+Reference_Burden_Agreement,test,Quadratic_Weighted_Kappa,0.627,"reference tier from true defect-label count (0/1/2/3+), not official quality ground truth"
+Reference_Burden_Agreement,test,Macro_F1_vs_Reference,0.6184,"reference tier from true defect-label count (0/1/2/3+), not official quality ground truth"
+Quality_Rules,all,Frozen_Before_Test,True,QR1-QR4 defined from prediction count only
+Quality_Rules,all,Prediction_Threshold,0.5,existing approved default; no threshold tuning
+Quality_Rules,all,Rule_Inputs,4 binary Random Forest predictions only,"no ground-truth labels, no cluster ID"
+Clustering_Integration,validation,Integrated,No,Not integrated - retain Random Forest-only assessment (no candidate improved validation agreement)
+Clustering_Integration,validation,RF_only_Exact_Tier_Match,0.8069,baseline validation agreement
+Clustering_Integration,validation,Exact_Tier_Match :: RF + KM-A (escalate Cluster 0 when predicted count >= 1),0.7188,"Within_One_Tier=0.9798, Mean_Abs_Tier_Diff=0.3013"
+Clustering_Integration,validation,Exact_Tier_Match :: RF + KM-B (escalate Cluster 0 always),0.6854,"Within_One_Tier=0.9809, Mean_Abs_Tier_Diff=0.3337"
+Clustering_Integration,validation,Exact_Tier_Match :: RF + KM-C (escalate Cluster 1 when predicted count == 2),0.8021,"Within_One_Tier=0.9639, Mean_Abs_Tier_Diff=0.2345"

@@ -1,0 +1,41 @@
+Section,Metric,Value,Notes
+Dataset,Total prepared images,12568,train + validation + test
+Dataset,Training images,8797,clustering fit data
+Dataset,Validation images,1885,transform / predict only
+Dataset,Test images,1886,transform / predict only (no tuning)
+Features,Clustering input feature count,15,"15 approved handcrafted features, exact order preserved"
+Features,Feature order,GLCM_Contrast | GLCM_Correlation | GLCM_Energy | LBP_Histogram_Entropy | Gabor_Response_Energy | Canny_Edge_Density | Sobel_Edge_Magnitude_Mean | Laplacian_Edge_Variance | Connected_Component_Count | Largest_Component_Solidity | Defect_Aspect_Ratio | Skeleton_Branching_Complexity | Image_Entropy | SSIM_to_Reference | Fourier_Peak_Frequency,stored in scaler.feature_names_in_
+Leakage control,Target labels used for clustering fitting/selection,No,labels opened only in Step 5 post-hoc interpretation
+Leakage control,Scaler fitted on,Training split only,"8,797 rows; validation/test transformed with fitted scaler"
+Leakage control,PCA fitted on,Training split only,"8,797 rows; validation/test projected with fitted PCA"
+Leakage control,Test data used for tuning,No,no parameter or rule used test labels
+K-Means selection,Selected K,2,primary reusable clustering model
+K-Means selection,Configuration,"init=k-means++, n_init=10, max_iter=300, random_state=42",KMeans scikit-learn
+K-Means selection,Training silhouette,0.3545,"full 8,797 training rows"
+K-Means selection,Validation silhouette,0.3549,"fitted model predict, no refit"
+K-Means selection,Training inertia (WCSS),99302.1341,15-dimensional standardised space
+K-Means selection,Validation inertia (WCSS),19648.1328,distance to fitted centroids
+K-Means selection,Training Davies-Bouldin,1.0993,lower is better
+K-Means selection,Training Calinski-Harabasz,2892.00,higher is better
+K-Means selection,Selection protocol,"Max training silhouette subject to >=90% of max, |train-validation| <= 0.05, min cluster >= 1% of training",pre-declared before looking at labels
+Cluster sizes,train Cluster 0,"1,306 (14.85%)","n=8,797"
+Cluster sizes,train Cluster 1,"7,491 (85.15%)","n=8,797"
+Cluster sizes,validation Cluster 0,296 (15.70%),"n=1,885"
+Cluster sizes,validation Cluster 1,"1,589 (84.30%)","n=1,885"
+Cluster sizes,test Cluster 0,318 (16.86%),"n=1,886"
+Cluster sizes,test Cluster 1,"1,568 (83.14%)","n=1,886"
+Algorithm comparison,K-Means configuration,K-Means (K=2),"Full training set (8,797 samples)"
+Algorithm comparison,K-Means silhouette,0.3545,Suitable - integrated as primary clustering model
+Algorithm comparison,K-Means out-of-sample prediction,Yes (native predict),no surrogate assignment invented
+Algorithm comparison,Agglomerative configuration,"Agglomerative (linkage=complete, K=2)","Full training set (8,797 samples)"
+Algorithm comparison,Agglomerative silhouette,0.5064,Comparable but not integrated - no out-of-sample predict
+Algorithm comparison,Agglomerative out-of-sample prediction,No (no native predict),no surrogate assignment invented
+Algorithm comparison,DBSCAN configuration,"DBSCAN (closest-to-viable attempt: eps=3.0, min_samples=10)","Non-noise subset only (8,732 of 8,797 samples) - optimistic, not directly comparable"
+Algorithm comparison,DBSCAN silhouette,0.5193,Unsuitable - excluded from pipeline (no configuration met viability criteria)
+Algorithm comparison,DBSCAN out-of-sample prediction,No (no native predict),no surrogate assignment invented
+PCA,PC1 explained variance,38.14%,fitted on standardised training features
+PCA,PC2 explained variance,19.95%,fitted on standardised training features
+PCA,Cumulative PC1+PC2 explained variance,58.09%,visualization only; clustering still uses all 15 features
+Post-hoc interpretation,Training Cluster 0 label composition,Defect-free 37.44%; C1 12.86%; C2 4.82%; C3 46.09%; C4 0.54%; multi-label 2+ 1.76%,labels used only post-hoc; cluster IDs are not defect classes or severity grades
+Post-hoc interpretation,Training Cluster 1 label composition,Defect-free 48.52%; C1 6.14%; C2 1.47%; C3 40.09%; C4 7.40%; multi-label 2+ 3.59%,labels used only post-hoc; cluster IDs are not defect classes or severity grades
+Post-hoc interpretation,Interpretation verdict,Moderate descriptive association only,clusters are not suitable as quality/severity classes; both contain many defect-free images

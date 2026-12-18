@@ -1,0 +1,13 @@
+Split,Category_Order,Quality_Assessment,Count,Percentage,Split_Total
+train,0,No predicted defects,4075,46.323,8797
+train,1,Low predicted defect burden,4307,48.96,8797
+train,2,Moderate predicted defect burden,412,4.683,8797
+train,3,High predicted defect burden,3,0.034,8797
+validation,0,No predicted defects,1019,54.058,1885
+validation,1,Low predicted defect burden,808,42.865,1885
+validation,2,Moderate predicted defect burden,58,3.077,1885
+validation,3,High predicted defect burden,0,0.0,1885
+test,0,No predicted defects,1027,54.454,1886
+test,1,Low predicted defect burden,806,42.736,1886
+test,2,Moderate predicted defect burden,53,2.81,1886
+test,3,High predicted defect burden,0,0.0,1886

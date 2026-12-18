@@ -1,0 +1,2 @@
+Model_Path,Model_Type,Base_Estimator,SHA256_Before,Deserialization_Warnings,Warning_Messages,n_features_in_,Feature_Order_Exact,Multilabel,n_classes_,Output_Classes,n_estimators_,Predict_Shape_Validation,Proba_Shape_Validation,Probability_Min,Probability_Max,Prediction_Threshold,Status
+Models/trained_models/random_forest_model.joblib,OneVsRestClassifier,RandomForestClassifier,e1abb63bc690f70d1ece44808960cb13838c96e9fe636ed5bd0f35855aa178db,0,No warnings,15,True,True,4,"[0, 1, 2, 3]",4,"(1885, 4)","(1885, 4)",0.0,0.999458,0.5,Verified

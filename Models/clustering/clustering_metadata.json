@@ -1,0 +1,253 @@
+{
+  "project": "Inspectra-X",
+  "stage": "Stage 10 - Unsupervised Clustering",
+  "notebook": "Notebooks/10_clustering.ipynb",
+  "generated_utc": "2026-12-18T19:48:11+00:00",
+  "random_state": 42,
+  "features": {
+    "n_features": 15,
+    "feature_order": [
+      "GLCM_Contrast",
+      "GLCM_Correlation",
+      "GLCM_Energy",
+      "LBP_Histogram_Entropy",
+      "Gabor_Response_Energy",
+      "Canny_Edge_Density",
+      "Sobel_Edge_Magnitude_Mean",
+      "Laplacian_Edge_Variance",
+      "Connected_Component_Count",
+      "Largest_Component_Solidity",
+      "Defect_Aspect_Ratio",
+      "Skeleton_Branching_Complexity",
+      "Image_Entropy",
+      "SSIM_to_Reference",
+      "Fourier_Peak_Frequency"
+    ],
+    "excluded_columns": [
+      "ImageId",
+      "Class_1",
+      "Class_2",
+      "Class_3",
+      "Class_4"
+    ],
+    "feature_order_source": "Stage 4 approved handcrafted feature set; scaler.feature_names_in_ verified"
+  },
+  "splits": {
+    "train": 8797,
+    "validation": 1885,
+    "test": 1886,
+    "total": 12568
+  },
+  "preprocessing": {
+    "scaler": "sklearn.preprocessing.StandardScaler",
+    "fitted_on": "training split only (8,797 x 15)",
+    "artifact": "Models/clustering/clustering_scaler.joblib",
+    "validation_test_strategy": "transform only with fitted scaler"
+  },
+  "primary_model": {
+    "algorithm": "KMeans",
+    "selected_k": 2,
+    "parameters": {
+      "n_clusters": 2,
+      "init": "k-means++",
+      "n_init": 10,
+      "max_iter": 300,
+      "random_state": 42
+    },
+    "artifact": "Models/clustering/kmeans_model.joblib",
+    "supports_out_of_sample_predict": true,
+    "training_metrics": {
+      "silhouette": 0.35445002079674803,
+      "davies_bouldin": 1.0993144127436143,
+      "calinski_harabasz": 2892.001849974703,
+      "inertia": 99302.13410572124
+    },
+    "validation_metrics": {
+      "silhouette": 0.35494239384400517,
+      "inertia": 19648.132849340655,
+      "silhouette_gap_train_minus_validation": -0.000492373047257133
+    },
+    "cluster_sizes_training": {
+      "0": 1306,
+      "1": 7491
+    },
+    "cluster_sizes_validation": {
+      "0": 296,
+      "1": 1589
+    },
+    "cluster_sizes_test": {
+      "0": 318,
+      "1": 1568
+    },
+    "selection_protocol": "Max training silhouette subject to >=90% of max, |train-validation| <= 0.05, min cluster >= 1% of training",
+    "elbow_knee_cross_check": 3,
+    "selection_caveat": "K=3 has marginally higher Calinski-Harabasz and is the elbow knee, but lower silhouette and larger train-validation gap; K=2 selected by pre-declared silhouette-and-stability protocol."
+  },
+  "comparison_algorithms": {
+    "Agglomerative": {
+      "integrated": false,
+      "training_only": true,
+      "supports_out_of_sample_predict": false,
+      "best_eligible": {
+        "linkage": "complete",
+        "k": 2,
+        "silhouette": 0.5063883289004104,
+        "davies_bouldin": 0.8570640417550223,
+        "calinski_harabasz": 753.2241530707062,
+        "cluster_sizes": "8660, 137"
+      },
+      "configurations_evaluated": 15,
+      "non_degenerate_rule": "every cluster >= 1% of training rows (>= 88 images)",
+      "reason_not_integrated": "No native predict(); higher silhouette only by isolating 137 extreme images."
+    },
+    "DBSCAN": {
+      "integrated": false,
+      "training_only": true,
+      "supports_out_of_sample_predict": false,
+      "suitable": false,
+      "configurations_evaluated": 30,
+      "viable_configurations": 0,
+      "viability_rule": ">=2 clusters, noise <=10%, every cluster >=1% of training rows",
+      "closest_to_viable_attempt": {
+        "eps": 3.0,
+        "min_samples": 10,
+        "n_clusters": 2,
+        "noise_count": 65,
+        "noise_pct": 0.739,
+        "non_noise_silhouette": 0.5193279069403272,
+        "cluster_sizes": "8708, 24",
+        "smallest_cluster_share_pct": 0.273
+      },
+      "reason_not_integrated": "No configuration met all viability criteria; high non-noise silhouettes are optimistic artifacts of removing noise and isolating tiny peripheral clusters; no native predict()."
+    }
+  },
+  "pca": {
+    "artifact": "Models/clustering/clustering_pca.joblib",
+    "fitted_on": "training split only (8,797 x 15 standardised features)",
+    "n_components": 2,
+    "purpose": "2D visualization only; not a replacement for 15-feature clustering",
+    "explained_variance_ratio": [
+      0.38140989934991326,
+      0.1995186726276931
+    ],
+    "explained_variance_pct": [
+      38.140989934991325,
+      19.95186726276931
+    ],
+    "cumulative_explained_variance_pct": 58.09285719776064,
+    "transform_strategy": "validation and test projected with training-fitted PCA only"
+  },
+  "posthoc_interpretation": {
+    "labels_used_only_after_clustering": true,
+    "cluster_ids_are_not_defect_classes_or_severity": true,
+    "verdict": "moderate descriptive association only",
+    "training_cluster_0": {
+      "n": 1306,
+      "defect_free_pct": 37.443,
+      "class_1_pct": 12.864,
+      "class_2_pct": 4.824,
+      "class_3_pct": 46.095,
+      "class_4_pct": 0.536,
+      "multi_label_2plus_pct": 1.761
+    },
+    "training_cluster_1": {
+      "n": 7491,
+      "defect_free_pct": 48.525,
+      "class_1_pct": 6.141,
+      "class_2_pct": 1.468,
+      "class_3_pct": 40.088,
+      "class_4_pct": 7.396,
+      "multi_label_2plus_pct": 3.591
+    }
+  },
+  "leakage_controls": [
+    "Only 15 approved handcrafted features used as clustering input.",
+    "StandardScaler fitted on training split only.",
+    "PCA fitted on training split only; validation/test only transformed.",
+    "No target labels used in clustering fitting, K selection, algorithm comparison or PCA.",
+    "Test labels not used for tuning or selection; test assignments generated via native predict().",
+    "Labels opened only in Step 5 post-hoc interpretation."
+  ],
+  "limitations": [
+    "Clusters are feature-space groups, not defect classes or quality/severity grades.",
+    "Both clusters contain many defect-free images; label associations are mixed and descriptive.",
+    "Distance-based clustering silhouette is modest (~0.35) in 15-D heavy-tailed standardised feature space.",
+    "Agglomerative and DBSCAN have no native predict(); no surrogate assignment invented.",
+    "DBSCAN unsuitable by pre-declared viability rule; high non-noise silhouettes optimistic.",
+    "PCA 2D projection preserves only 58.09% variance and is for visualization only.",
+    "No ground-truth quality labels exist; no accuracy or certification claims."
+  ],
+  "execution_environment": {
+    "python": "3.10.11",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "scikit_learn": "1.7.2",
+    "joblib": "1.6.0"
+  },
+  "artifacts": {
+    "models": {
+      "clustering_scaler": {
+        "path": "Models/clustering/clustering_scaler.joblib",
+        "exists": true,
+        "size_bytes": 1131,
+        "sha256": "fc1b49e30db4238b522400a54600f09ec6256b0e8be8f3836b71643e0ecca23c"
+      },
+      "kmeans_model": {
+        "path": "Models/clustering/kmeans_model.joblib",
+        "exists": true,
+        "size_bytes": 3010,
+        "sha256": "c94d5faedb24447e060d3070b5abcf46d36be7af48e0f49b4097c3e5fb4488a6"
+      },
+      "clustering_pca": {
+        "path": "Models/clustering/clustering_pca.joblib",
+        "exists": true,
+        "size_bytes": 1038,
+        "sha256": "5279c32292c4204da7d997a31f4ebeb262212d064de1f78b0a9f64d4542e1031"
+      }
+    },
+    "reports": {
+      "clustering_report": {
+        "path": "Reports/clustering/clustering_report.md",
+        "exists": true,
+        "size_bytes": 12799,
+        "sha256": "f000f9d365ce97ddc0ba379832ce4bcc4deb383b394ebb4f92c4ff2f95c8c601"
+      },
+      "clustering_summary": {
+        "path": "Reports/clustering/clustering_summary.csv",
+        "exists": true,
+        "size_bytes": 4341,
+        "sha256": "1bfb2d974b8d97421b845da21a3315be7ce87f72c1153fe1efd403ebec5564d8"
+      },
+      "clustering_evaluation": {
+        "path": "Reports/clustering/clustering_evaluation.csv",
+        "exists": true,
+        "size_bytes": 2244,
+        "sha256": "a2d7a8c549b90c0689fde466ab14fc4f2781147b78509a503501fa4b26f69fff"
+      },
+      "cluster_assignments": {
+        "path": "Reports/clustering/cluster_assignments.csv",
+        "exists": true,
+        "size_bytes": 528937,
+        "sha256": "32a1b4551540705eebaee1c1b761c772880c26c690fac2cdd8a3be9039cc2989"
+      },
+      "cluster_distribution": {
+        "path": "Reports/clustering/cluster_distribution.csv",
+        "exists": true,
+        "size_bytes": 1401,
+        "sha256": "9d27a28fc15f0e8235b89f3d7dc75e55b453c531ac5ead2e8fa8882d90d1eb64"
+      },
+      "cluster_interpretation": {
+        "path": "Reports/clustering/cluster_interpretation.csv",
+        "exists": true,
+        "size_bytes": 2092,
+        "sha256": "149d5a683e19a3304c8c10073101ac52a67f7e02aaf06d5704840bf79b2a693f"
+      }
+    },
+    "visualizations": [
+      "Reports/clustering/visualizations/elbow_curve.png",
+      "Reports/clustering/visualizations/silhouette_comparison.png",
+      "Reports/clustering/visualizations/pca_clusters.png",
+      "Reports/clustering/visualizations/cluster_distribution.png"
+    ]
+  }
+}

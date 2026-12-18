@@ -1,0 +1,4 @@
+Split,N_Images,Exact_Tier_Match,Within_One_Tier,Mean_Abs_Tier_Diff,Quadratic_Weighted_Kappa,Macro_F1_vs_Reference
+train,8797,0.9783,1.0,0.0217,0.9667,0.8977
+validation,1885,0.8069,0.9889,0.2042,0.6414,0.6008
+test,1886,0.7959,0.9894,0.2147,0.627,0.6184

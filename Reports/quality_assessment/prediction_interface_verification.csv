@@ -1,0 +1,4 @@
+Split,N_Images,Predict_Shape,Proba_Shape,Pred_Binary_Only,Prob_Min,Prob_Max,Predicted_Positives_Total,Predicted_Per_Class,Threshold_0.5_Matches_Predict,Predicted_Defect_Count_Distribution
+train,8797,"(8797, 4)","(8797, 4)",True,0.0,1.0,5140,"Class_1=672, Class_2=210, Class_3=3663, Class_4=595",True,0:4075; 1:4307; 2:412; 3:3
+validation,1885,"(1885, 4)","(1885, 4)",True,0.0,0.999458,924,"Class_1=80, Class_2=39, Class_3=718, Class_4=87",True,0:1019; 1:808; 2:58
+test,1886,"(1886, 4)","(1886, 4)",True,0.0,0.999024,912,"Class_1=98, Class_2=50, Class_3=703, Class_4=61",True,0:1027; 1:806; 2:53

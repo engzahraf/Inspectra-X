@@ -1,0 +1,109 @@
+Section,Metric,Value,Details
+Environment,Run date (local),2026-12-19,Phase 4 final integration execution date
+Environment,Operating system,Windows-10-10.0.26300-SP0,"Machine=AMD64; Processor=AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD"
+Environment,Python,3.10.11,Executable basename=python.exe
+Environment,Package: numpy,2.2.6,Numerical arrays
+Environment,Package: pandas,2.3.3,Tabular data / CSV
+Environment,Package: scikit-learn,1.7.2,"Random Forest OneVsRest, scaler, KMeans, PCA, metrics"
+Environment,Package: joblib,1.6.0,Model serialization/deserialization
+Environment,Package: opencv-python / cv2,5.0.0,"Preprocessing, filters, Canny, morphology"
+Environment,Package: scikit-image,0.25.2,"GLCM, LBP, hysteresis threshold, skeletonize, convex hull"
+Environment,Package: matplotlib,3.10.9,Report visualizations
+Environment,Package: Pillow,12.3.0,Image I/O validation
+Environment,Package: scipy,1.15.3,Transitive scientific dependency
+Environment,Package: xgboost,3.2.0,Benchmark models only; not used in final inference pipeline
+Environment,Git branch,feature/ml-pipeline,HEAD=221f06e
+Environment,Tracked files modified / staged,0 / 0,Expected 0 / 0; no commit or push performed
+Environment,Untracked entries in git status,9,"New Stage 10, Stage 11, Phase 4 deliverables and README remain uncommitted/untracked by instruction"
+Data,Prepared dataset schema,ImageId + 15 features + 4 targets = 20 columns,Feature order frozen across all splits
+Data,Full prepared rows,12568,Features/steel_defect_features.csv and Prepared/steel_defect_ml_dataset.csv
+Data,Train / Validation / Test rows,"8,797 / 1,885 / 1,886",70.00% / 15.00% / 15.01%
+Data,Feature 01,GLCM_Contrast,Approved handcrafted feature; exact order required
+Data,Feature 02,GLCM_Correlation,Approved handcrafted feature; exact order required
+Data,Feature 03,GLCM_Energy,Approved handcrafted feature; exact order required
+Data,Feature 04,LBP_Histogram_Entropy,Approved handcrafted feature; exact order required
+Data,Feature 05,Gabor_Response_Energy,Approved handcrafted feature; exact order required
+Data,Feature 06,Canny_Edge_Density,Approved handcrafted feature; exact order required
+Data,Feature 07,Sobel_Edge_Magnitude_Mean,Approved handcrafted feature; exact order required
+Data,Feature 08,Laplacian_Edge_Variance,Approved handcrafted feature; exact order required
+Data,Feature 09,Connected_Component_Count,Approved handcrafted feature; exact order required
+Data,Feature 10,Largest_Component_Solidity,Approved handcrafted feature; exact order required
+Data,Feature 11,Defect_Aspect_Ratio,Approved handcrafted feature; exact order required
+Data,Feature 12,Skeleton_Branching_Complexity,Approved handcrafted feature; exact order required
+Data,Feature 13,Image_Entropy,Approved handcrafted feature; exact order required
+Data,Feature 14,SSIM_to_Reference,Approved handcrafted feature; exact order required
+Data,Feature 15,Fourier_Peak_Frequency,Approved handcrafted feature; exact order required
+Data,Multi-label images (>=2 targets),train=292; validation=65; test=70,Independent binary labels preserved; total=427
+Data,Target columns,"Class_1, Class_2, Class_3, Class_4",One class per column (Class_1..Class_4)
+Model: random_forest_model,Algorithm,Random Forest Classifier,"Primary multi-label classifier (Stages 8-11, Phase 4 inference)"
+Model: random_forest_model,Artifact path,Models/trained_models/random_forest_model.joblib,"Size=16,034,045 bytes"
+Model: random_forest_model,SHA-256,e1abb63bc690f70d1ece44808960cb13838c96e9fe636ed5bd0f35855aa178db,Verified unchanged after integration
+Model: random_forest_model,Model type / base estimator,OneVsRestClassifier of RandomForestClassifier,4 independent binary estimators
+Model: random_forest_model,Feature contract,n_features_in_=15; exact order=True,Matches approved 15-feature list
+Model: random_forest_model,Multi-label contract,multilabel_=True; n_classes_=4,"Output classes [0, 1, 2, 3]"
+Model: random_forest_model,Scaler included,False,"OneVsRest(RandomForestClassifier(n_estimators=200, max_depth=18, min_samples_leaf=2, class_weight='balanced', random_state=42))"
+Model: random_forest_model,Deserialization warnings,0,Read-only load under active Python 3.10.11 / scikit-learn 1.7.2
+Model: random_forest_model,Stage 9 test metrics (reference),Macro_F1=0.5975; Micro_F1=0.7365; Macro_ROC_AUC=0.9458,From Reports/model_evaluation/test_evaluation_metrics.csv
+Model: xgboost_model,Algorithm,XGBoost Classifier,Benchmark comparison only (Stages 8-9); not loaded by final inference pipeline
+Model: xgboost_model,Artifact path,Models/trained_models/xgboost_model.joblib,"Size=628,514 bytes"
+Model: xgboost_model,SHA-256,4bd36f9fa8ab68dfcc92b383163c6e435acc81d67a71689acdaa7ee763cd0de4,Verified unchanged after integration
+Model: xgboost_model,Model type / base estimator,OneVsRestClassifier of XGBClassifier,4 independent binary estimators
+Model: xgboost_model,Feature contract,n_features_in_=15; exact order=True,Matches approved 15-feature list
+Model: xgboost_model,Multi-label contract,multilabel_=True; n_classes_=4,"Output classes [0, 1, 2, 3]"
+Model: xgboost_model,Scaler included,False,"OneVsRest(XGBClassifier(n_estimators=250, max_depth=5, learning_rate=0.05, subsample=0.8, colsample_bytree=0.8, random_state=42))"
+Model: xgboost_model,Deserialization warnings,0,Read-only load under active Python 3.10.11 / scikit-learn 1.7.2
+Model: xgboost_model,Stage 9 test metrics (reference),Macro_F1=0.5898; Micro_F1=0.7267; Macro_ROC_AUC=0.9415,From Reports/model_evaluation/test_evaluation_metrics.csv
+Model: knn_model,Algorithm,K-Nearest Neighbors (KNN),Benchmark comparison only (Stages 8-9); not loaded by final inference pipeline
+Model: knn_model,Artifact path,Models/trained_models/knn_model.joblib,"Size=7,747,836 bytes"
+Model: knn_model,SHA-256,2c1a5305ff9ff3de904cdd6445882fdd5952056fc12221a97f2bb5ee0d343207,Verified unchanged after integration
+Model: knn_model,Model type / base estimator,OneVsRestClassifier of Pipeline,4 independent binary estimators
+Model: knn_model,Feature contract,n_features_in_=15; exact order=True,Matches approved 15-feature list
+Model: knn_model,Multi-label contract,multilabel_=True; n_classes_=4,"Output classes [0, 1, 2, 3]"
+Model: knn_model,Scaler included,True,"OneVsRest(Pipeline(StandardScaler -> KNeighborsClassifier(n_neighbors=5, weights='distance')))"
+Model: knn_model,Deserialization warnings,0,Read-only load under active Python 3.10.11 / scikit-learn 1.7.2
+Model: knn_model,Stage 9 test metrics (reference),Macro_F1=0.5054; Micro_F1=0.6826; Macro_ROC_AUC=0.8516,From Reports/model_evaluation/test_evaluation_metrics.csv
+Model: logistic_regression_model,Algorithm,Logistic Regression,Benchmark comparison only (Stages 8-9); not loaded by final inference pipeline
+Model: logistic_regression_model,Artifact path,Models/trained_models/logistic_regression_model.joblib,"Size=2,493 bytes"
+Model: logistic_regression_model,SHA-256,66597de7cf0a13c197c09cea38bcf36cade07f1e97b997db7ca1bade68489090,Verified unchanged after integration
+Model: logistic_regression_model,Model type / base estimator,OneVsRestClassifier of Pipeline,4 independent binary estimators
+Model: logistic_regression_model,Feature contract,n_features_in_=15; exact order=True,Matches approved 15-feature list
+Model: logistic_regression_model,Multi-label contract,multilabel_=True; n_classes_=4,"Output classes [0, 1, 2, 3]"
+Model: logistic_regression_model,Scaler included,True,"OneVsRest(Pipeline(StandardScaler -> LogisticRegression(C=1.0, class_weight='balanced', max_iter=1000, random_state=42)))"
+Model: logistic_regression_model,Deserialization warnings,0,Read-only load under active Python 3.10.11 / scikit-learn 1.7.2
+Model: logistic_regression_model,Stage 9 test metrics (reference),Macro_F1=0.3572; Micro_F1=0.4588; Macro_ROC_AUC=0.8418,From Reports/model_evaluation/test_evaluation_metrics.csv
+Model: svm_model,Algorithm,Support Vector Machine (SVM),Benchmark comparison only (Stages 8-9); not loaded by final inference pipeline
+Model: svm_model,Artifact path,Models/trained_models/svm_model.joblib,"Size=1,509,085 bytes"
+Model: svm_model,SHA-256,36c6ffe532fbc2bfeed17a17e22f031dc2fc73e8c4b11d6f32fa30a71583231f,Verified unchanged after integration
+Model: svm_model,Model type / base estimator,OneVsRestClassifier of Pipeline,4 independent binary estimators
+Model: svm_model,Feature contract,n_features_in_=15; exact order=True,Matches approved 15-feature list
+Model: svm_model,Multi-label contract,multilabel_=True; n_classes_=4,"Output classes [0, 1, 2, 3]"
+Model: svm_model,Scaler included,True,"OneVsRest(Pipeline(StandardScaler -> SVC(C=1.0, kernel='rbf', class_weight='balanced', probability=True, random_state=42)))"
+Model: svm_model,Deserialization warnings,0,Read-only load under active Python 3.10.11 / scikit-learn 1.7.2
+Model: svm_model,Stage 9 test metrics (reference),Macro_F1=0.4835; Micro_F1=0.6072; Macro_ROC_AUC=0.9241,From Reports/model_evaluation/test_evaluation_metrics.csv
+Clustering artifact: scaler,Artifact path,Models/clustering/clustering_scaler.joblib,"Size=1,131 bytes"
+Clustering artifact: scaler,SHA-256,fc1b49e30db4238b522400a54600f09ec6256b0e8be8f3836b71643e0ecca23c,"StandardScaler fitted on training-only X_train (8,797 rows); exact 15-feature order"
+Clustering artifact: scaler,Role,Descriptive clustering / visualization only - NOT integrated into quality assessment or final_predictions.csv,Stage 11 validation-only comparison rejected cluster context
+Clustering artifact: KMeans,Artifact path,Models/clustering/kmeans_model.joblib,"Size=3,010 bytes"
+Clustering artifact: KMeans,SHA-256,c94d5faedb24447e060d3070b5abcf46d36be7af48e0f49b4097c3e5fb4488a6,"K=2, init=k-means++, n_init=10, max_iter=300, random_state=42; training silhouette 0.3545, validation 0.3549"
+Clustering artifact: KMeans,Role,Descriptive clustering / visualization only - NOT integrated into quality assessment or final_predictions.csv,Stage 11 validation-only comparison rejected cluster context
+Clustering artifact: PCA,Artifact path,Models/clustering/clustering_pca.joblib,"Size=1,038 bytes"
+Clustering artifact: PCA,SHA-256,5279c32292c4204da7d997a31f4ebeb262212d064de1f78b0a9f64d4542e1031,"2 components fitted on training-only standardised data; PC1 38.14%, PC2 19.95%, cumulative 58.09%"
+Clustering artifact: PCA,Role,Descriptive clustering / visualization only - NOT integrated into quality assessment or final_predictions.csv,Stage 11 validation-only comparison rejected cluster context
+Clustering artifact: metadata,Metadata path,Models/clustering/clustering_metadata.json,"JSON keys=['artifacts', 'comparison_algorithms', 'execution_environment', 'features', 'generated_utc', 'leakage_controls', 'limitations', 'notebook', 'pca', 'posthoc_interpretation', 'preprocessing', 'primary_model']"
+Final inference pipeline,Module path,Inference/inference_pipeline.py,Reusable raw-image and precomputed-feature inference entry point
+Final inference pipeline,Integration runner,Inference/run_final_integration.py,Reproducible Phase 4 verification/report generator
+Final inference pipeline,Primary classifier,Models/trained_models/random_forest_model.joblib,Only classifier used by the pipeline; no retraining
+Final inference pipeline,Prediction threshold,0.5,Existing approved default; no threshold tuning; predict() == predict_proba() >= 0.5
+Final inference pipeline,Packaged SSIM reference asset,Inference/assets/ssim_reference_fb4ad0679.png,ImageId=fb4ad0679.jpg; SHA-256=c535a74747387af8cd2cbf25e35d4873d525e6bf5627ea4708e2bc93b8ae01be; byte-identical to Stage 4 Processed reference
+Final inference pipeline,Preprocessing,Stage 3 logic: validate 256x1600x3 uint8 BGR -> cv2.COLOR_BGR2GRAY only,"No filtering, normalisation, or resizing"
+Final inference pipeline,Feature extraction,Stage 4 exact 15 handcrafted features in frozen order,Single-threaded OpenCV mode for deterministic Canny output matching Notebook 04
+Final inference pipeline,Final prediction CSV schema (11 columns),"ImageId, Class_1_Prediction, Class_2_Prediction, Class_3_Prediction, Class_4_Prediction, Class_1_Probability, Class_2_Probability, Class_3_Probability, Class_4_Probability, Quality_Assessment, Assessment_Explanation",No Cluster_ID column because clustering was not integrated
+Quality rules,QR1: No predicted defects,Predicted defect-class count k=0 at threshold 0.5,Frozen before test evaluation; prediction-count-only input; not an official industrial quality grade
+Quality rules,QR2: Low predicted defect burden,Predicted defect-class count k=1 at threshold 0.5,Frozen before test evaluation; prediction-count-only input; not an official industrial quality grade
+Quality rules,QR3: Moderate predicted defect burden,Predicted defect-class count k=2 at threshold 0.5,Frozen before test evaluation; prediction-count-only input; not an official industrial quality grade
+Quality rules,QR4: High predicted defect burden,Predicted defect-class count k>=3 at threshold 0.5,Frozen before test evaluation; prediction-count-only input; not an official industrial quality grade
+Quality rules,K-Means context integration decision,Not integrated - Random Forest-only assessment retained,"Validation exact reference-tier match: RF-only 0.8069 vs KM-A 0.7188, KM-B 0.6854, KM-C 0.8021"
+Test quality distribution,No predicted defects,1027 images (54.454%),"Frozen rules applied once to 1,886 test rows"
+Test quality distribution,Low predicted defect burden,806 images (42.736%),"Frozen rules applied once to 1,886 test rows"
+Test quality distribution,Moderate predicted defect burden,53 images (2.810%),"Frozen rules applied once to 1,886 test rows"
+Test quality distribution,High predicted defect burden,0 images (0.000%),"Frozen rules applied once to 1,886 test rows"

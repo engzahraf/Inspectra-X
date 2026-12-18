@@ -1,0 +1,9 @@
+Split,Approach,N_Images,Exact_Tier_Match,Within_One_Tier,Mean_Abs_Tier_Diff,Quadratic_Weighted_Kappa,Macro_F1_vs_Reference
+train,RF-only,8797,0.9783,1.0,0.0217,0.9667,0.8977
+train,RF + KM-A (escalate Cluster 0 when predicted count >= 1),8797,0.887,0.9961,0.1169,0.8513,0.5834
+train,RF + KM-B (escalate Cluster 0 always),8797,0.8338,0.9961,0.1701,0.7861,0.5559
+train,RF + KM-C (escalate Cluster 1 when predicted count == 2),8797,0.9481,0.9874,0.0646,0.8902,0.529
+validation,RF-only,1885,0.8069,0.9889,0.2042,0.6414,0.6008
+validation,RF + KM-A (escalate Cluster 0 when predicted count >= 1),1885,0.7188,0.9798,0.3013,0.5826,0.4019
+validation,RF + KM-B (escalate Cluster 0 always),1885,0.6854,0.9809,0.3337,0.5415,0.3866
+validation,RF + KM-C (escalate Cluster 1 when predicted count == 2),1885,0.8021,0.9639,0.2345,0.5877,0.414

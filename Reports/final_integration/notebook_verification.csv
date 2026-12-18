@@ -1,0 +1,11 @@
+Notebook,Total_Cells,Code_Cells,Error_Outputs,Unexecuted_Code_Cells,Deep_Learning_Imports,Status
+02_data_cleaning.ipynb,34,25,0,1,0,PASS
+03_image_preprocessing.ipynb,35,16,0,0,0,PASS
+04_feature_extraction.ipynb,54,30,0,0,0,PASS
+05_dataset_preparation.ipynb,25,12,0,0,0,PASS
+06_exploratory_data_analysis.ipynb,23,11,0,0,0,PASS
+07_feature_selection.ipynb,21,10,0,0,0,PASS
+08_model_training.ipynb,33,16,0,0,0,PASS
+09_model_evaluation.ipynb,35,18,0,0,0,PASS
+10_clustering.ipynb,57,34,0,0,0,PASS
+11_quality_assessment.ipynb,26,15,0,0,0,PASS

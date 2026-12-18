@@ -1,0 +1,49 @@
+Split,Reference_Tier,Reference_Tier_Label,Predicted_Tier,Quality_Assessment,Count,Pct_Of_Reference_Tier
+train,0,Tier 0 (0 true labels),0,No predicted defects,4067,98.618
+train,0,Tier 0 (0 true labels),1,Low predicted defect burden,57,1.382
+train,0,Tier 0 (0 true labels),2,Moderate predicted defect burden,0,0.0
+train,0,Tier 0 (0 true labels),3,High predicted defect burden,0,0.0
+train,1,Tier 1 (1 true label),0,No predicted defects,8,0.183
+train,1,Tier 1 (1 true label),1,Low predicted defect burden,4249,96.987
+train,1,Tier 1 (1 true label),2,Moderate predicted defect burden,124,2.83
+train,1,Tier 1 (1 true label),3,High predicted defect burden,0,0.0
+train,2,Tier 2 (2 true labels),0,No predicted defects,0,0.0
+train,2,Tier 2 (2 true labels),1,Low predicted defect burden,1,0.345
+train,2,Tier 2 (2 true labels),2,Moderate predicted defect burden,288,99.31
+train,2,Tier 2 (2 true labels),3,High predicted defect burden,1,0.345
+train,3,Tier 3 (3-4 true labels),0,No predicted defects,0,0.0
+train,3,Tier 3 (3-4 true labels),1,Low predicted defect burden,0,0.0
+train,3,Tier 3 (3-4 true labels),2,Moderate predicted defect burden,0,0.0
+train,3,Tier 3 (3-4 true labels),3,High predicted defect burden,2,100.0
+validation,0,Tier 0 (0 true labels),0,No predicted defects,813,91.657
+validation,0,Tier 0 (0 true labels),1,Low predicted defect burden,73,8.23
+validation,0,Tier 0 (0 true labels),2,Moderate predicted defect burden,1,0.113
+validation,0,Tier 0 (0 true labels),3,High predicted defect burden,0,0.0
+validation,1,Tier 1 (1 true label),0,No predicted defects,186,19.936
+validation,1,Tier 1 (1 true label),1,Low predicted defect burden,699,74.92
+validation,1,Tier 1 (1 true label),2,Moderate predicted defect burden,48,5.145
+validation,1,Tier 1 (1 true label),3,High predicted defect burden,0,0.0
+validation,2,Tier 2 (2 true labels),0,No predicted defects,20,30.769
+validation,2,Tier 2 (2 true labels),1,Low predicted defect burden,36,55.385
+validation,2,Tier 2 (2 true labels),2,Moderate predicted defect burden,9,13.846
+validation,2,Tier 2 (2 true labels),3,High predicted defect burden,0,0.0
+validation,3,Tier 3 (3-4 true labels),0,No predicted defects,0,
+validation,3,Tier 3 (3-4 true labels),1,Low predicted defect burden,0,
+validation,3,Tier 3 (3-4 true labels),2,Moderate predicted defect burden,0,
+validation,3,Tier 3 (3-4 true labels),3,High predicted defect burden,0,
+test,0,Tier 0 (0 true labels),0,No predicted defects,804,90.236
+test,0,Tier 0 (0 true labels),1,Low predicted defect burden,85,9.54
+test,0,Tier 0 (0 true labels),2,Moderate predicted defect burden,2,0.224
+test,0,Tier 0 (0 true labels),3,High predicted defect burden,0,0.0
+test,1,Tier 1 (1 true label),0,No predicted defects,205,22.162
+test,1,Tier 1 (1 true label),1,Low predicted defect burden,683,73.838
+test,1,Tier 1 (1 true label),2,Moderate predicted defect burden,37,4.0
+test,1,Tier 1 (1 true label),3,High predicted defect burden,0,0.0
+test,2,Tier 2 (2 true labels),0,No predicted defects,18,25.714
+test,2,Tier 2 (2 true labels),1,Low predicted defect burden,38,54.286
+test,2,Tier 2 (2 true labels),2,Moderate predicted defect burden,14,20.0
+test,2,Tier 2 (2 true labels),3,High predicted defect burden,0,0.0
+test,3,Tier 3 (3-4 true labels),0,No predicted defects,0,
+test,3,Tier 3 (3-4 true labels),1,Low predicted defect burden,0,
+test,3,Tier 3 (3-4 true labels),2,Moderate predicted defect burden,0,
+test,3,Tier 3 (3-4 true labels),3,High predicted defect burden,0,

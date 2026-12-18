@@ -1,0 +1,7 @@
+Check,Expected,Observed,Passed,Details
+Schema matches Stage 11 final_predictions.csv (11 required columns),exact schema,"['ImageId', 'Class_1_Prediction', 'Class_2_Prediction', 'Class_3_Prediction', 'Class_4_Prediction', 'Class_1_Probability', 'Class_2_Probability', 'Class_3_Probability', 'Class_4_Probability', 'Quality_Assessment', 'Assessment_Explanation']",True,
+ImageId content and order match test split,"1,886 aligned IDs",1886 IDs; aligned=True,True,
+"Four binary predictions exact match on all 1,886 rows",0 mismatching binary cells,"0 mismatches ({'Class_1_Prediction': 0, 'Class_2_Prediction': 0, 'Class_3_Prediction': 0, 'Class_4_Prediction': 0})",True,
+Predicted probabilities match Stage 11 outputs,max abs diff <= 1e-12,4.441e-16,True,
+Frozen quality categories exact match,0 mismatches,0 mismatches,True,
+Assessment_Explanation exact match,0 mismatches,0 mismatches,True,

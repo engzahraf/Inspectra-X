@@ -1,0 +1,13 @@
+Split,Class,Positive_Count,Negative_Count,Positive_Pct,Imbalance_Ratio_Neg_to_Pos
+train,Class_1,628,8169,7.139,13.01
+train,Class_2,173,8624,1.967,49.85
+train,Class_3,3605,5192,40.98,1.44
+train,Class_4,561,8236,6.377,14.68
+validation,Class_1,134,1751,7.109,13.07
+validation,Class_2,37,1848,1.963,49.95
+validation,Class_3,772,1113,40.955,1.44
+validation,Class_4,120,1765,6.366,14.71
+test,Class_1,135,1751,7.158,12.97
+test,Class_2,37,1849,1.962,49.97
+test,Class_3,773,1113,40.986,1.44
+test,Class_4,120,1766,6.363,14.72

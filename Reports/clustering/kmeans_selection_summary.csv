@@ -1,0 +1,2 @@
+Selected_K,N_Init,Random_State,Silhouette_Max_Train,Silhouette_Eligibility_Floor,Selected_Train_Silhouette,Selected_Validation_Silhouette,Silhouette_Gap,Elbow_CrossCheck_K,Selected_Train_Inertia,Selected_Validation_Inertia,Min_Cluster_Size_Train,Max_Cluster_Share_Pct_Train,Selection_Rule
+2,10,42,0.35445002079674803,0.31900501871707326,0.35445002079674803,0.35494239384400517,-0.000492373047257133,3,99302.13410572124,19648.132849340655,1306,85.15402978288053,"Max training silhouette subject to >=90% of max, |train-validation| <= 0.05, min cluster >= 1% of training"
